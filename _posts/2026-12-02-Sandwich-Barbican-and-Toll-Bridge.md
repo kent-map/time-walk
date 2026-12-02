@@ -18,7 +18,11 @@ Sandwich is pretty. Snow is nice but cold. Doesn't it look pretty? It's a cold w
 
 
 
-{% include embed/youtube.html vid="ihD7x-3ttMc" caption="sandwich" %}
+This is before and after images
+
+{% include embed/image-compare.html
+    before="wc:Barbican and bridge from high street view, Sandwich, Kent.jpg"
+    after="wc:The Barbican and Toll Bridge in winter, Sandwich, Kent.jpg"%}
 
 
 
