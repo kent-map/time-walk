@@ -28,8 +28,6 @@ The Coastguard, formerly known as ‘Green Man’, was a pub associated with smu
 
 Deal in particular was an optimal location for smuggling due to its narrow alleyways and streets running parallel to the beach. It was so infamous in fact, that in January 1785, the Prime Minister at the time, William Pitt the Younger, ordered the burning of the fishing fleet and lugger boats on Deal beach. Whether the order was actually carried out is still debated to this day. Because of heavy duties and import taxes on goods such as tea, alcohol, lace and wool, these measures would not have deterred the smugglers for long. It wasn’t until taxes were lowered in the 19th century and illegal imports because less profitable that smuggling declined Wool exports only became legal after the Wool Act of 18259.[^ref6],[^ref7]
 
-{% include embed/image.html src="wc:TOURIST "SMUGGLING" POSTCARD, ST MARGARET'S BAY, KENT.jpg" %}
-
 ### References
 
 [^ref1]: [Communityad](https://www.communityad.co.uk/exclusives/fishing-luggers-a-history-offishing-in-deal/), 2/12/2026.   
