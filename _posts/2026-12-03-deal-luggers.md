@@ -4,7 +4,7 @@ description: A brief history of lugger boats, smuggling and fishing on Deal beac
 author: Stephanie Dale
 date: 2026-12-03
 categories: [ Deal ]
-tags: [ Fishing ]
+tags: [ Fishing, Smuggling, Lifeboats, Luggers ]
 published: true
 featured: true
 image: https://upload.wikimedia.org/wikipedia/commons/2/25/Deal_luggers_%283%29.jpg
