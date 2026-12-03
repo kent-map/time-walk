@@ -29,6 +29,6 @@ During the valiant rescue operation, the 'Victory' was swamped by the heavy seas
 ### References
 
 John Hilton. _Thanet - An Outline History_. Hadlow of Tonbridge, Kent, 1982.   
-Susan Morris. “Shipwreck of the ‘Northern Belle’ and the loss of the ‘Victory’ 2013” Empties of Thanet: www.emptageof thanet.co.uk 
+Susan Morris. “Shipwreck of the ‘Northern Belle’ and the loss of the ‘Victory’ 2013” Empties of Thanet: www.emptageofthanet.co.uk 
 
 
