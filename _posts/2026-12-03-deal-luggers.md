@@ -16,7 +16,7 @@ Deal beach has served as a popular spot for angling flatfish and mackerel in spr
 
 Many of the fish caught along Deal beach were sold to the local fish canning factory on Sandown road, North Deal, which specialised in sprats; a small, high-fat fish that preserve exceptionally well when canned in oil. The owner, Percy Edgar, was once a chairman for the Deal and District Angling Association (later changed to Deal and Walmer Angling Association) and sold rations to the British army during WW1. However, after the factory’s closure sometime in the 20th century, commercial fishing in Deal became much smaller scale and many people chose to fish recreationally.[^ref3],[^ref4] 
 
-{% include embed/image.html src="wc:A_Good_Catch_of_Sprats.jpg Postcard of a group of sprat fishermen with a catch, Deal, Kent, c. 1900s" %}
+{% include embed/image.html src="wc:A_Good_Catch_of_Sprats.jpg" %}
 
 The size of lugger boat would vary, though most were large enough to house a sizeable crew and small enough to be manned by one or two persons, making them highly versatile for various types of fishing. Lugger boats were the forerunners of lifeboats, for instance the Lady Haig, built in 1928, was 27 feet in length and served in the evacuation of Dunkirk before resuming her role as a fishing boat on Deal beach.[^ref5] 
 
