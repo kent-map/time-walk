@@ -7,7 +7,7 @@ categories: [ Deal ]
 tags: [ Fishing ]
 published: true
 featured: true
-image: wc:Deal luggers (3).jpg
+image: https://upload.wikimedia.org/wikipedia/commons/2/25/Deal_luggers_%283%29.jpg
 ---
 
 Deal beach has served as a popular spot for angling flatfish and mackerel in spring and summer, and plaice in the colder months. Cod were once plentiful, and a staple at Deal, until beach management and industrial fishing saw their population decline. Traditional lugger boats were a favourite among fishermen, thanks for their swiftness and durability against the strong currents of the English channel; and to this day lugger boats can still be found on the shingle beaches of Deal and Walmer.[^ref1],[^ref2] 
