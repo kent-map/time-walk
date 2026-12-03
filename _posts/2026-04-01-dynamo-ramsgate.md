@@ -6,7 +6,7 @@ date: 2026-04-01
 categories: [ Ramsgate ]
 tags: [ Ramsgate, World War 2 ]
 published: true
-featured: true
+featured: false
 image: https://upload.wikimedia.org/wikipedia/commons/8/82/Dynamo_-The_Spirit_of_Ramsgate.jpg
 entreluma: true
 ---
