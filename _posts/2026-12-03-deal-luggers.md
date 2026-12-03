@@ -7,6 +7,7 @@ categories: [ Deal ]
 tags: [ Fishing, Smuggling, Lifeboats, Luggers ]
 published: true
 featured: true
+permalink: /deal/deal-luggers/
 image: https://upload.wikimedia.org/wikipedia/commons/2/25/Deal_luggers_%283%29.jpg
 ---
 
