@@ -7,7 +7,7 @@ categories: [ Broadstairs ]
 tags: [ Broadstairs, Literary tourism, Dickens ]
 permalink: /broadstairs/a-christmas-carol
 published: true
-featured: false
+featured: true
 image: wc:A Christmas carol (1900) (14757100236).jpg
 ---
 
