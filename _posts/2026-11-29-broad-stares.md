@@ -36,7 +36,7 @@ Sadly the painting has not been recovered and there were fears no copies of the 
 <br><br>
 A search through the archives to May 1964 uncovered the article entitled, ‘Who Was The Lady? Mrs Christian’s reminiscences of Charles Dickens’.[^ref4] Miraculously the story was accompanied by a black-and-white photographic reproduction of the stolen picture. Soon a copy was winging its way back to Broadstairs where it was framed and hung in the back hall of Dickens House Museum. And there it still hangs today. 
 <br><br>
-In the 1989 _Thanet Times_ story about its theft, Mrs Smith said the original sketch was ‘sepia line-and-wash’. _The Dickensian_’s copy and therefore the one now hanging in Dickens House Museum is monochrome.[^ref5] So, using the power of my computer’s image editing software, I bring you . . . the pen-and-ink sketch with its original sepia wash.
+In the 1989 _Thanet Times_ story about its theft, Mrs Smith said the original sketch was ‘sepia line-and-wash’. _The Dickensian_’s copy and therefore the one now hanging in Dickens House Museum is monochrome.[^ref5] 
 
 ### References
 
