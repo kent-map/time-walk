@@ -6,8 +6,7 @@ date: 2026-12-03
 categories: [ Deal ]
 tags: [ Fishing ]
 published: false
-featured: false
-media_subpath: /assets/img
+featured: true
 image: wc:Deal luggers (3).jpg
 ---
 
