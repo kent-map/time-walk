@@ -4,7 +4,7 @@ description: A visit to Broadstairs inspires the project. Note this article cont
 author: Prof. Carolyn Oulton 
 date: 2026-04-08
 categories: [ Broadstairs ]
-tags: [ Broadstairs, Dickens ]
+tags: [ Dickens ]
 published: true
 featured: false
 image: "https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/IMG_1361.JPG"
