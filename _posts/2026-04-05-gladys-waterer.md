@@ -4,7 +4,7 @@ description: Gladys Waterer shaped early twentieth-century Dickens performance c
 author: Professor Carolyn Oulton
 date: 2026-04-05
 categories: [ Broadstairs ]
-tags: [ Broadstairs ]
+tags: [ Dickens ]
 published: true
 featured: false
 permalink: /broadstairs/gladys-waterer-biography/
