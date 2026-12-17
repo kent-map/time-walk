@@ -4,7 +4,7 @@ description: What happens when two of Britain's literary giants meet?
 author: Ken Nickoll
 date: 2026-11-27
 categories: [ Broadstairs ]
-tags: [ Broadstairs, Dickens, Literary tourism ]
+tags: [ Dickens, Literary tourism ]
 permalink: /broadstairs/dickens-and-wordsworth
 published: true
 featured: false
