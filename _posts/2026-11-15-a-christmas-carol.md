@@ -4,7 +4,7 @@ description: A strange dream becomes an all-time classic.
 author: Ken Nickoll
 date: 2026-11-15
 categories: [ Broadstairs ]
-tags: [ Broadstairs, Literary tourism, Dickens ]
+tags: [ Literary tourism, Dickens ]
 permalink: /broadstairs/a-christmas-carol
 published: true
 featured: true
