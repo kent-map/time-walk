@@ -4,7 +4,7 @@ description: Prof. Carolyn Oulton traces the begins of seaside holidays from the
 author: Professor Carolyn Oulton
 date: 2026-02-15
 categories: [ Broadstairs ]
-tags: [ Broadstairs, Resorts, Seaside. Sea bathing, Tourism ]
+tags: [ Resorts, Seaside, Sea bathing, Tourism ]
 image: wc:Venus's_bathing,_a_woman_swimming_in_the_sea_at_Margate._Wellcome_L0017752.jpg
 layout: post
 permalink: /kent/kent-seaside-resorts
