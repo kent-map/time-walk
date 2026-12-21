@@ -19,7 +19,7 @@ By the 1880s, with steam now replacing sail, boatman faced hard times. It was cl
 
 {% include embed/image.html src="wc:The_Promenade%2C_Deal%2C_England-LCCN2002696655.jpg" %}
 
-Deal could not hope to compete with the Thanet towns of [Margate](/19c/19c-margate) and [Ramsgate](/19c/19c-ramsgate) in terms of the number of visitors it attracted. But many holiday makers were nonetheless drawn to the town during the summer to enjoy the sea breezes, the bustle of sea-front and the comings and goings of vessels in the Downs.
+Deal could not hope to compete with the Thanet towns of [Margate](https://storiesofkent.org.uk/19c/19c-margate/) and [Ramsgate](https://storiesofkent.org.uk/19c/19c-ramsgate/) in terms of the number of visitors it attracted. But many holiday makers were nonetheless drawn to the town during the summer to enjoy the sea breezes, the bustle of sea-front and the comings and goings of vessels in the Downs.
 
 The Town Council did its best to encourage the tourism by sponsoring band concerts and various kinds of entertainment at the end of the pier. But it was hard going at times. There was so much opposition to spending money on a new concert hall on the site of an old roller-skating rink that it was a full 30 years before the “Pavilion” was opened. Only five years later it had to be leased as a cinema.
 

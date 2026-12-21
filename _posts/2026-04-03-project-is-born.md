@@ -13,7 +13,7 @@ entreluma: true
 
 Archival projects are great for disrupting hierarchies, for several reasons. Perhaps there is that one piece of evidence everyone has been looking for. But a bit like a game of Pass the Parcel, no one quite knows who will pick up the envelope with the vital clue inside, just at the right moment. There are different kinds of knowledge, whether that is gained through personal memory, a museum qualification or research into a specific period. Finding ways to collaborate involves having conversations and asking questions.
 
-We first approached the Dickens House Museum in Broadstairs in connection with our ongoing Digital Heritage project Kent Maps Online. Excitingly for us, the museum held boxes of uncatalogued material: no one was entirely sure what was on those mysterious slides that had been put in a drawer for safe keeping some time in the 1980s. When we visited with a placement student, the last thing we expected to find was the rate book showing George Eliot’s summer holiday in 1852.
+We first approached the Dickens House Museum in Broadstairs in connection with our ongoing Digital Heritage project Kent Maps Online (now Stories of Kent). Excitingly for us, the museum held boxes of uncatalogued material: no one was entirely sure what was on those mysterious slides that had been put in a drawer for safe keeping some time in the 1980s. When we visited with a placement student, the last thing we expected to find was the rate book showing George Eliot’s summer holiday in 1852.
 
 {% include embed/youtube.html vid="1IIqJsVn-RM" caption="Video: Applied Humanities student Michael at the Dickens Museum" %}
 

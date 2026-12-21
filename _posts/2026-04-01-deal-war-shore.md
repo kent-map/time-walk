@@ -18,7 +18,7 @@ toc: false
 
 Primarily known for its long stretch of shingle beach, [Deal]({{ site.baseurl }}/seascape/deal) may appear like any seaside town to most, but there is a vast history below the waves and onshore. The town has been involved in war and conflict throughout time. Let us explore Deal's rich military history.
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/9a5975c8-3fc2-4974-b85a-3c666bcb5ad4.jpg" aspect="1.538" caption="Rough Sea at Deal" attribution="Kent Maps Online Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/9a5975c8-3fc2-4974-b85a-3c666bcb5ad4.jpg" aspect="1.538" caption="Rough Sea at Deal" attribution="Stories of Kent Collection" %}
 
 **Julius Caesar - 55 BCE**    
 When planning his invasion of England, Julius Caesar was informed about the flat shingle beach of Deal. Calais is only 43 kilometres (as the crow flies) from Deal, meaning the French coast is clearly visible from the stony seafront. This provided an easy route for Caesar and his troops to travel to England from France, or so they thought.

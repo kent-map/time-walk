@@ -17,7 +17,7 @@ The Victorians were quick to realise that writers’ houses are effective ‘too
 
 {% include embed/image.html src="wc:Broadstairs Jetty.jpg" %}
 
-Book-length guides to Dickens’s Kent started to appear from around this time. Some, such as Robert Langton’s Charles _Dickens and Rochester_ (London: Chapman and Hall, 1880) focused on a specific place. Others, such as Robert Allbutt’s 1886 _Rambles in Dickens-Land_, offered a wider scope and practical suggestions for undertaking literary walks and trips. Both [Thomas Frost’s](https://www.kent-maps.online/19c/19c-frost-biography/) 1880 _In Kent with Charles Dickens_ and William R. Hughes’s 1891 _A Week’s Tramp in Dickens Land_ tell the story of the writers’ own adventures in Kentish Dickens Land.
+Book-length guides to Dickens’s Kent started to appear from around this time. Some, such as Robert Langton’s Charles _Dickens and Rochester_ (London: Chapman and Hall, 1880) focused on a specific place. Others, such as Robert Allbutt’s 1886 _Rambles in Dickens-Land_, offered a wider scope and practical suggestions for undertaking literary walks and trips. Both [Thomas Frost’s](https://storiesofkent.org.uk/19c/19c-frost-biography/) 1880 _In Kent with Charles Dickens_ and William R. Hughes’s 1891 _A Week’s Tramp in Dickens Land_ tell the story of the writers’ own adventures in Kentish Dickens Land.
 <br><br>
 The presence of Dickens himself was not the only lure. The desire for a particular place to be proved the ‘real’ location for a novel could lead to intense competition, suggested by the challenging title of [_The Real Dickens Land_](https://archive.org/details/realdickenslandw0000ward/mode/2up) written by Henry Snowden Ward and Catherine Weed Barnes Ward in 1904.
 <br><br>
